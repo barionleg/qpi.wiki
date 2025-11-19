@@ -1,5 +1,8 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
+<img width="420" height="400" alt="image" src="https://github.com/user-attachments/assets/86a0d406-defa-45c4-889b-29afc4b5a447" />
+
+
 元Ä₽i©ი  20251118_22:36
 
 元ARISiharmonical_Pi ⚻ 
