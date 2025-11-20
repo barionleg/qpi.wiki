@@ -5,11 +5,15 @@
 
 元Ä₽i©ი  20251118_22:36
 
-元ARISiharmonical_Pi ⚻ 
+         20251120_19:52 
 
-⚻_Q_ART_ПიÅ℞
+[元ARISiharmonical_Pi ⚻ ](https://barionleg.github.io/qpi/index.html)
 
-3,142857142857143
+[⚻_Q_ART_ПიÅ℞](https://barionleg.github.io/qpi/index.html)
+
+[3,142857142857143](https://barionleg.github.io/qpi/index.html)
+
+https://barionleg.github.io/qpi/index.html
 
 <img width="915" height="459" alt="image" src="https://github.com/user-attachments/assets/c6c85237-0fc8-462a-9ea1-3e6987f07bb0" />
 
