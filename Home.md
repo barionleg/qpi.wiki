@@ -1,5 +1,9 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
+# R=С/2π  R=88/2*3.142857142857143   R=88/6.285714285714286=14  diameTRiØ of PIANO 🎹 d'bÅЯR 🔵 D'B'LÅuPuNKT = 28
+
+# HÅRmიниск Пи (quantics pi ㅎი⚻), remembæred @20240505. That fact, it stayd without any resonance from my or neigbourhood circles where Quant Physiciens  existed sience CCCP means NO ANY SCIENTIFIC RESEARCH GOING ON, JUST REPEAATING WHAT WAS REMEMBÆREd by MY/OuR PARANTS && GRANdPARANTS ... By the way d'BÅЯRიн "Д'БÅЯРин" (ჼ°ЯRuИ [Боярин](https://ru.wikipedia.org/wiki/Бояре)) = ПеДиАТР (barnvård, actually b'ARN_WÅRd as I guessed so long). It means that so called "d'RevoLjusion" (if we fastlook on d'wårdginal Physic Chemie PyCckuü = ₽_RussiAN ДРЕвоЛЮСЬ ЙОН = Фонарный Столп с Йонным Освещением КОЛЯ ДйоДЕРНИКОЛАЭР, мой ДЕДушк ㅎØÖ₽ПпПппიП (gör ThoothARTZ & ARTZ i Gynekologiჼ med ommA Eugenia voи DANNEMARCK). (added  @20251130 8:52)
+
 <img width="420" height="400" alt="image" src="https://github.com/user-attachments/assets/86a0d406-defa-45c4-889b-29afc4b5a447" />
 
 
