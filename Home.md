@@ -8,6 +8,12 @@
 
 # diameTRiØ of PIANO 🎹 d'bÅЯR 🔵 D'B'LÅuPuNKT = 28
 
+# A = π*R²   The area of a circle is pi times the radius squared (A = π r²).
+
+# A = π*14² = 3.142857142857143*196 = 616.
+
+
+
 # HÅRmიниск Пи ☰ 3.142857142857143 (quantics pi ㅎი⚻), remembæred @20240505. 
 
 That fact, it stayd without any resonance from my or neigbourhood circles where Quant Physiciens  existed sience CCCP means NO ANY SCIENTIFIC RESEARCH GOING ON, JUST REPEAATING WHAT WAS REMEMBÆREd by MY/OuR PARANTS && GRANdPARANTS ... By the way d'BÅЯRიн "Д'БÅЯРин" (ჼ°ЯRuИ [Боярин](https://ru.wikipedia.org/wiki/Бояре)) = ПеДиАТР (barnvård, actually b'ARN_WÅRd as I guessed so long). It means that so called "d'RevoLjusion" (if we fastlook on d'wårdginal Physic Chemie PyCckuü = ₽_RussiAN ДРЕвоЛЮСЬ ЙОН = Фонарный Столп с Йонным Освещением КОЛЯ ДйоДЕРНИКОЛАЭР, мой ДЕДушк ㅎØÖ₽ПпПппიП (gör ThoothARTZ & ARTZ i Gynekologiჼ med ommA Eugenia voи DANNEMARCK). (added  @20251130 8:52)
