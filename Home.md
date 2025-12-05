@@ -1,5 +1,8 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
+https://barionleg.github.io/qpi/index.html
+
+
 # [R=С/2π](https://www.youtube.com/watch?v=MJvbb87wK5c)  
 
 # R=88/2*3.142857142857143   
