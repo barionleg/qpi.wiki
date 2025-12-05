@@ -2,6 +2,9 @@
 
 https://barionleg.github.io/qpi/index.html
 
+<img width="720" height="228" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/harmoniclick_qpi.gif" />
+
+
 
 # [R=С/2π](https://www.youtube.com/watch?v=MJvbb87wK5c)  
 
