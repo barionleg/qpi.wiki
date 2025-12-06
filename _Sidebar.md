@@ -21,6 +21,8 @@ document.getElementById("qpiß").innerHTML = 3.142857142857143;
 </body>
 </html>
 
+<img width="598" height="500" alt="image" src="https://github.com/user-attachments/assets/08ccf4c8-cb27-43ef-a3dd-cd08886516ba" />
+
 ```
 
 
