@@ -1,5 +1,7 @@
 [Welcome to the eocaltavista wiki!](https://github.com/barionleg/eocaltavista/wiki/)
 
+https://numeropedia.fandom.com/wiki/User:Cardiffelectric
+
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
 
 ### to view enlarged [EM SPECTRUM TAVLAN](https://barionleg.github.io/cka_cky_115/spectrzoom/index.html)
