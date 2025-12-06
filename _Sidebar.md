@@ -1,4 +1,4 @@
-www.w3
+[www.w3](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_pi)
 
 
 ```
@@ -8,7 +8,7 @@ www.w3
 <html>
 <body>
 
-<h2>JavaScript harmoniclick quaитიk PI </h2>
+<h2>JavaScript harmoniclick quaитიk qpi </h2>
 
 <p>Harmoniclick PI (approximately 3.142857142857143):</p>
 
