@@ -1,4 +1,4 @@
-Comparison_of_Pi_identities
+[Comparison_of_Pi_identities](https://github.com/barionleg/qpi/wiki/Comparison_of_Pi_identities)
 
 The following table shows how various identities appear when τ = 2π is used instead of π. For a more complete list, see [List of formulae involving π.](https://en.wikipedia.org/wiki/List_of_formulae_involving_%CF%80)
 
