@@ -40,3 +40,45 @@ document.getElementById("qpiß").innerHTML = 3.142857142857143;
 <img width="618" height="155" alt="image" src="https://github.com/user-attachments/assets/01ffb5ea-5f97-4bf8-95b9-832f8c91e1bf" />
 
 
+[Базальные ганглии ( БГ ) или базальные ядра  Basal_ganglia](https://en.wikipedia.org/wiki/Basal_ganglia)
+
+
+@basal_ganglia arrived from:  [Dopamine](https://en.wikipedia.org/wiki/Dopamine)
+
+@Dopamine arrived from: when I compare my oPpAs Еким_ВостОК <> Mike_Bostock script d3.v4.0.0-alpha.28.min.js & my own tempicad3e.js
+
+Arrived to @[Behavioral_addiction](https://en.wikipedia.org/wiki/Behavioral_addiction): Behavioral addiction, process addiction,[1] or non-substance-related disorder[2] is a form of addiction that involves a compulsion to engage in a rewarding non-substance-related behavior – sometimes called a natural reward[3][4] – despite any negative consequences to the person's physical, mental, social or financial well-being.
+
+in one word genetic OPpA ☍ Chainlink to different sciences to drive so called Planet (SpaceCraft there are planted Plantagen by scientists, wissenschaftler, vetenskaparna, научные деятеЛи, მეცნიერნი ... all worked in own spheres; playroles are other thing by different tid kontinuumer) 
+
+https://barionleg.github.io/colorbrewerY/Clock/tempicad3e.js  it about a Clock & Calendar, like I think now TempheratuR SPEEd, where SPEEd = [СРЕДА](ttps://ru.wikipedia.org/wiki/Воздушная_среда)  see https://ru.wikipedia.org/wiki/Среда_(значения)                                                                                 
+
+but temperature are more then Temp, when flying onr Aeronautical object moves, to get its velocity, need to know even gas density it moves and many more, 
+
+abreviatured at TempheratuR. Why so? Because on different Solar systems we are a part of huge engine where 400 ☀ Sol or HelioNucleic ⚛ Engines connected 
+
+on Sub way stage with Hyperspace Lanes with each other & Central Galactical "Wave hole" (before called black hole, wich are other thing, blå = blue ck = haerackloglife of a man & hole = h²Œ ЛЭй илижек Нიkleic Nucleic  ... 
+
+
+click image to enlarge
+
+[<img width="500" height="720" alt="image" src="https://github.com/user-attachments/assets/37afbcdb-b6c6-48c2-a148-b9344451585e" />
+](https://upload.wikimedia.org/wikipedia/commons/9/9e/Basal_ganglia_circuits.svg)
+
+
+Arrived at [Einschtein Problem](https://en.wikipedia.org/wiki/Einstein_problem) 
+
+В плоской дискретной геометрии задача Эйнштейна заключается в существовании одной протоплитки , которая сама по себе образует апериодический набор протоплиток , то есть фигуры, способной разбить пространство на мозаику, но только непериодическим образом. Такая фигура называется эйнштейном , что происходит от немецкого слова ein Stein , означающего «один камень».
+
+<img width="220" height="203" alt="image" src="https://github.com/user-attachments/assets/93fc735d-20f6-42eb-b8b7-a9e29f663cc0" />
+
+
+& [18 Gilbert Problem Восемнадцатая проблема Гильберта](https://en.wikipedia.org/wiki/Hilbert%27s_eighteenth_problem) described in PARIS 18 ARChiTECTuRE at whole image of Brain function at time of listening MOCIKA or  Classic Music 🎶 Visualised by me [here ](https://github.com/aibolem/3D-Cellular-Automata/wiki/Einstein_problem-Triangeln-&-hat)
+
+solved at: https://barionleg.github.io/comamino-polymer/build/superid/index.html
+
+<img width="901" height="514" alt="image" src="https://github.com/user-attachments/assets/8b5bb328-b367-4338-9ec3-b459fc004e0f" />
+
+
+
+important are [Dither](https://en.wikipedia.org/wiki/Dither)
