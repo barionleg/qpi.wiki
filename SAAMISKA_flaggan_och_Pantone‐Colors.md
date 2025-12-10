@@ -40,6 +40,13 @@ Röd sidan är 255 pixels
 
 <img width="878" height="615" alt="image" src="https://github.com/user-attachments/assets/cb4398a9-dd81-4902-8b19-c05ab30267c7" />
 
+# Nytt mitt mått enligt qpi (Pi_HARMONISKT)
+
+<img width="550" height="445" alt="mitt_mått" src="https://github.com/user-attachments/assets/a8b41953-d2ac-482f-9ea9-ed83eabeefdb" />
+
+<img width="800" height="645" alt="image" src="https://github.com/user-attachments/assets/d9823e77-f468-42d5-a80b-a878e9d119b8" />
+
+
 ___
 ___
 
