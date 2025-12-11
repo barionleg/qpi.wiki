@@ -1,6 +1,6 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
-# GrandPi & GrandPÅRAнтი იჼიsiერად 
+# GrandPi & GrandPi'元'ÅRAнтი იჼიsiერად 
 
 https://barionleg.github.io/qpi/index.html
 
