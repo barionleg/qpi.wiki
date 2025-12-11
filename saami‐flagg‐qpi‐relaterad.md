@@ -1,4 +1,4 @@
-[Welcome to the saami-flagg-qpi wiki!](https://github.com/barionleg/saami-flagg-qpi/wiki/Home)
+[Welcome to the saami-flagg-qpi related wiki!](https://github.com/barionleg/saami-flagg-qpi/wiki/Home)
 
 
 # EXAMPLE: SAAMI FLAGg
