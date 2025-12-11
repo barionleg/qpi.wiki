@@ -1,5 +1,7 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
+# GrandPi & GrandPÅRAнтი იჼიsiერად 
+
 https://barionleg.github.io/qpi/index.html
 
 <img width="720" height="228" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/harmoniclick_qpi.gif" />
