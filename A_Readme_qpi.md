@@ -1,5 +1,4 @@
-A_Readme
-
+[A_Readme_qpi](https://github.com/barionleg/qpi/wiki/A_Readme)
 
 # [Welcome to the qpi](https://github.com/barionleg/qpi/wiki/Home/)
 
