@@ -15,11 +15,11 @@ https://barionleg.github.io/pantone-colors/
 ___
 ___
 
-NORDIC 
+[NORDIC ](https://github.com/barionleg/kodbok/wiki/Theatrum_mundi_et_temporis#:~:text=In-,Nordic%20rune%20stones,-described%20such%20db)
 
-CO-OPERATION
+[CO-OPERATION
 
-DATA:
+DATA:](https://www.norden.org/en/information/sami-flag)
 
 The official yellow colour is Pantone 116C, which corresponds fairly accurately to the digital colours:  R:255  G:206  B:0  C:1  M:18  Y:100  K:0   
 
