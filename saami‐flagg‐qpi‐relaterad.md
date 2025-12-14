@@ -23,7 +23,7 @@ The official green colour is Pantone 356C, which corresponds fairly accurately t
 
 The official red colour is Pantone 485C, which corresponds fairly accurately to the digital colours: R:220  G:36  B:31  C:8  M:98  Y:100  K:1
 
-<img width="800" height="645" alt="Samisk_flag_info" src="https://github.com/user-attachments/assets/fa151961-192e-47fb-a8b7-40a80d5405a6" />
+![Samisk_flag20info787988_o](https://github.com/user-attachments/assets/cfd43db7-d8aa-43dc-af7c-8f77385d0757)
 
 ___
 ___
